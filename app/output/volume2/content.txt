@@ -1,0 +1,181 @@
+12 Sets 2 713   
+Introduction 713   
+Number of Elements for Two Sets 714   
+Number of Elements for Three Sets 717   
+Syllogism 727   
+C.X.C. Past Paper Questions 731   
+
+13 Algebra 2 733   
+Addition and Subtraction of Algebraic Terms 733   
+Laws of Indices 734   
+Changing the Subject of a Formula 737   
+Distributive Law 751   
+Product of Two Binomial Expressions 754   
+Factorizing Using the Distributive Law 767   
+Factorizing as the Product of two Binomial Expressions 768   
+Factorizing as a Perfect Square 772   
+Factorizing as the Difference of two Squares 774   
+Factorizing a Quadratic Expression 775   
+Algebraic Fractions 781   
+Solution of a Quadratic Equation 784   
+Solution of Simultaneous Equations—one Linear and one non-linear 793   
+Word Problems 795   
+C.X.C. Past Paper Questions 799   
+
+14 Relations, Functions and Graphs 2 801   
+Relation and Function 801   
+Inverse of a Function 802   
+Solution of an Equation Using the Inverse of a Function 803   
+Flowchart (or Function Machine) 804   
+Graph of a Function and its Inverse 805   
+Composite Functions 807   
+Inverse of a Composite Function 810   
+Interpolating and Extrapolating 814   
+Graph of the Function f: x → a nx 818   
+Roots of a Quadratic Function 822   
+Solution of the Simultaneous Equations —One Linear and One Quadratic 824   
+Axis of Symmetry—Maximum or Minimum Value 830   
+Gradient of a Curve at a Point 834   
+Reciprocal Function 837   
+Rate of Change 841   
+Distance—Time Graph 846   
+Velocity—Time Graph 854   
+C.X.C. Past Paper Questions 865   
+
+15 Statistics 2 868   
+Introduction 868   
+Estimating the Mean from Grouped Data 868   
+Estimating the Mean from Grouped Data   
+using an Assumed Mean 869   
+Cumulative Frequency Table 874   
+Cumulative Frequency curves 879   
+Estimating the Median from Grouped Data 883   
+Estimating the Mode from Grouped Data 885   
+Interquartile Range and Semi-interquartile Range 888   
+Standard Deviation 892   
+Analysing Statistical Data 900   
+Probability 904   
+Mutually Exclusive Events 905   
+Independent Events 908   
+Dependent Events 910   
+C.X.C. Past Paper Questions 911   
+
+16 Geometry 2 915   
+Equation of a Straight Line 915   
+Determining an Equation Given m and a Point 916   
+Determining an Equation Given Two Points 917   
+Determining an Equation Given the Two Intercept Points 918   
+Analysis of y = mx + c 920   
+Parallel Lines 922   
+Perpendicular Lines 923   
+Length of a Line Segment and Mid-point of a Line Segment 924   
+Equation of the Perpendicular Bisector 926   
+C.X.C. Past Paper Questions 928   
+
+17 Geometry: Transformations 2 930   
+Translation 930   
+Reflection 933   
+Rotation 944   
+Enlargement 953   
+Glide Reflection 961   
+C.X.C. Past Paper Questions 966   
+
+18 Geometry: Trigonometry 2 968   
+Radian Measure of an Angle 968   
+Length of an Arc of a Circle 971   
+Area of a Sector of a Circle 974   
+Area of a Segment of a Circle 978   
+C.X.C. Past Paper Questions 981   
+
+19 Trigonometry 1 983   
+Trigonometrical Ratios of an Angle 983   
+Trigonometrical Ratios for 30° and 60° 983   
+Trigonometrical Ratios for 45° 984   
+Complementary Angles 985   
+Deducing Trigonometrical Ratios from a Trigonometrical Ratio 986   
+Squares of the Trigonometrical Ratios 987   
+Circular Functions of Angles Between 0° and 360° 988   
+Circular Functions of Angles Between -360° and 0° 993   
+Sine Rule 994   
+Cosine Rule 997   
+Area of a Parallelogram and are of a Triangle 1000   
+Trigonometrical Formula for the Area of a Triangle 1002   
+Area of a Segment of a Circle 1004   
+Area of a Segment of a Circle Given r and θ 1006   
+C.X.C. Past Paper Questions 1009   
+
+20 Vectors and Matrices 1 1011   
+Defining a Matrix 1011   
+Formalising a Matrix 1012   
+Addition and Subtraction of Matrices 1013   
+Scalar Multiplication 1015   
+Matrix Multiplication 1016   
+Equal Matrices 1020   
+Defining a Vector Quantity 1020   
+Representing a Vector Quantity 1021   
+A Vector as a Translation 1024   
+Equal Vectors 1025   
+Inverse Vectors (or Negative Vectors) 1025   
+Multiplying a Vector by a Scalar 1025   
+Vector Algebra 1026   
+Triangle Law of Vectors 1028   
+Parallelogram Law of Vectors 1032   
+Position Vector 1035   
+Displacement Vector 1037   
+Resultant Vector 1039   
+Unit Vector 1041   
+C.X.C. Past Paper Questions 1043
+
+21 Relations, Functions and Graphs 3 1047   
+Graph of the Cubic Function f:x→ax³ 1047   
+Graph of the Squared Reciprocal Function f: x → a x−2 1050   
+Graph of a Circular Function 1053   
+Graphical Solutions of a Trigonometrical Equation 1056   
+Maximum or Minimum Value of a Quadratic Equation 1058   
+Solution of a Quadratic Inequation 1062   
+Word Problem—Quadratic Inequation 1067   
+Linear Programming 1069   
+Areas Under a Curve 1074   
+Area Under a Velocity-Time Curve 1077   
+C.X.C. Past Paper Questions 1079   
+
+22 Geometry 3 1082   
+Angles in a Circle 1082   
+Tangent to a Circle 1087   
+Tangents to a Circle 1090   
+Angle Between a Tangent and a Chord 1094   
+Secant 1097   
+C.X.C. Past Paper Questions 1099   
+
+23 Trigonometry 2 1100   
+Proof of Cos2 A + Sin2 A = 1 and   
+Tan $A = { \frac { \sin A } { \cos A } }$ 1100   
+Solution of Trigonometrical Equations 1101   
+Trigonometrical Identities 1103   
+3-D Problems 1104   
+Angles of Elevation and Depression 1109   
+Relative Velocity 1117   
+The Earth—Latitude and Longitude 1127   
+C.X.C. Past Paper Questions 1140   
+
+24 Vectors and Matrices 2 1043   
+Determinant of a 2×2Matrix 1043   
+2 × 2 Adjoint Matrix 1144   
+Inverse of a Non-Singular 2 × 2 Matrix 1145   
+Solution of Simultaneous Equations 1147   
+Using Vectors to Solve Problems in   
+Geometry 1153   
+Determining the Matrix of a   
+Transformation 1158   
+Determining the Matrix of an Inverse   
+Transformation 1159   
+Composite Transformation 1161   
+C.X.C. Past Paper Questions 1169   
+C.X.C. Model Examinations - General   
+Proficiency   
+C.X.C. Model Examinations 1 to 6   
+Paper 1 - General Proficiency 1174   
+C.X.C. Model Examinations 1 to 6   
+Paper 2 - General Proficiency 1204   
+Three Figure Tables 1223   
+Answers 1239 

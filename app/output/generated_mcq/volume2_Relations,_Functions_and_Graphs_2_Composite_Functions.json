@@ -1,0 +1,72 @@
+[
+    {
+        "question_no": 1,
+        "chapter": "Relations, Functions and Graphs 2",
+        "topic": "Composite Functions",
+        "question": "What is the minimum value of the function f(x) = |x − 3| + |x + 1|?",
+        "options": [
+            "0",
+            "2",
+            "4",
+            "6"
+        ],
+        "correct_answer": 3,
+        "steps": "1) Interpret f(x) = |x − 3| + |x + 1| as the sum of distances from x to the points 3 and −1 on the real line.\n2) By the triangle inequality, for any x, |x − 3| + |x + 1| ≥ |3 − (−1)| = 4.\n3) Equality holds when x lies between −1 and 3 (inclusive). Indeed, for x ∈ [−1, 3], moving from −1 to 3 passes through x without backtracking, so the sum of distances equals the straight distance 4.\n4) Piecewise check confirms:\n   - If x ≤ −1: f(x) = (3 − x) + (−x − 1) = −2x + 2, minimized at x = −1 with value 4.\n   - If −1 ≤ x ≤ 3: f(x) = (3 − x) + (x + 1) = 4 (constant).\n   - If x ≥ 3: f(x) = (x − 3) + (x + 1) = 2x − 2, minimized at x = 3 with value 4.\n5) Therefore, the minimum value is 4, attained for all x ∈ [−1, 3].\n\nCorrect option: 4."
+    },
+    {
+        "question_no": 2,
+        "chapter": "Relations, Functions and Graphs 2",
+        "topic": "Composite Functions",
+        "question": "Solve for x: 3(2x − 5) + 4 = 2(x + 7)",
+        "options": [
+            "5",
+            "25/4",
+            "6",
+            "7"
+        ],
+        "correct_answer": 2,
+        "steps": "1) Expand the left side: 3(2x − 5) + 4 = 6x − 15 + 4 = 6x − 11.\n2) Expand the right side: 2(x + 7) = 2x + 14.\n3) Set the expressions equal: 6x − 11 = 2x + 14.\n4) Subtract 2x from both sides: 4x − 11 = 14.\n5) Add 11 to both sides: 4x = 25.\n6) Divide by 4: x = 25/4 = 6.25.\nTherefore, the correct option is 25/4. (Note: The provided “Correct Answer: 2” is not consistent with the equation.)"
+    },
+    {
+        "question_no": 3,
+        "chapter": "Relations, Functions and Graphs 2",
+        "topic": "Composite Functions",
+        "question": "What is the slope of the line passing through the points (2, 5) and (6, 17)?",
+        "options": [
+            "3",
+            "4",
+            "-3",
+            "1/3"
+        ],
+        "correct_answer": 1,
+        "steps": "1. Use the slope formula m = (y2 − y1) / (x2 − x1).\n2. Substitute the points (2, 5) and (6, 17): m = (17 − 5) / (6 − 2).\n3. Compute: m = 12 / 4 = 3.\nTherefore, the slope is 3, which corresponds to option '3'."
+    },
+    {
+        "question_no": 4,
+        "chapter": "Relations, Functions and Graphs 2",
+        "topic": "Composite Functions",
+        "question": "What is the slope of the line passing through the points (2, 3) and (6, 11)?",
+        "options": [
+            "-2",
+            "2",
+            "4",
+            "8"
+        ],
+        "correct_answer": 2,
+        "steps": "1) Use the slope formula m = (y2 − y1) / (x2 − x1).\n2) Let (x1, y1) = (2, 3) and (x2, y2) = (6, 11).\n3) Compute the differences: y2 − y1 = 11 − 3 = 8; x2 − x1 = 6 − 2 = 4.\n4) Divide to find the slope: m = 8 / 4 = 2.\nTherefore, the slope is 2, which matches option '2'."
+    },
+    {
+        "question_no": 5,
+        "chapter": "Relations, Functions and Graphs 2",
+        "topic": "Composite Functions",
+        "question": "For the quadratic function f(x) = x^2 - 4x + 7, what is its minimum value?",
+        "options": [
+            "3",
+            "4",
+            "5",
+            "7"
+        ],
+        "correct_answer": 1,
+        "steps": "1) Recognize f(x) = x^2 - 4x + 7 is a quadratic with a = 1 > 0, so it opens upward and has a minimum at its vertex.\n2) The x-coordinate of the vertex is x = -b/(2a). Here, a = 1 and b = -4, so x = -(-4)/(2·1) = 4/2 = 2.\n3) Evaluate f at x = 2: f(2) = (2)^2 - 4(2) + 7 = 4 - 8 + 7 = 3.\n4) Therefore, the minimum value of the function is 3, which corresponds to option '3'."
+    }
+]

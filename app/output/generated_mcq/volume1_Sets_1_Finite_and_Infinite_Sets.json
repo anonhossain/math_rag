@@ -1,0 +1,72 @@
+[
+    {
+        "question_no": 1,
+        "chapter": "Sets 1",
+        "topic": "Finite and Infinite Sets",
+        "question": "Given F = {odd numbers from 3 to 15 exclusive}, what is n(F)?",
+        "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+        ],
+        "correct_answer": 2,
+        "steps": "1) “From 3 to 15 exclusive” means do not include 3 or 15; take numbers strictly between them. 2) List the odd numbers strictly between 3 and 15: 5, 7, 9, 11, 13. 3) Count the elements: there are 5 numbers. Therefore n(F) = 5. Correct option: '5'."
+    },
+    {
+        "question_no": 2,
+        "chapter": "Sets 1",
+        "topic": "Finite and Infinite Sets",
+        "question": "Let F = {odd numbers from 3 to 15 exclusive} and H = {the first five letters in the English alphabet}. Which statement is true?",
+        "options": [
+            "3 ∈ F",
+            "15 ∈ F",
+            "11 ∈ F",
+            "g ∈ H"
+        ],
+        "correct_answer": 3,
+        "steps": "1) “Exclusive” means the endpoints are not included. So F = {odd numbers strictly between 3 and 15} = {5, 7, 9, 11, 13}.\n2) H = {the first five letters of the English alphabet} = {a, b, c, d, e}.\n3) Check each option:\n   - 3 ∈ F? No, 3 is excluded.\n   - 15 ∈ F? No, 15 is excluded.\n   - 11 ∈ F? Yes, 11 is one of {5, 7, 9, 11, 13}.\n   - g ∈ H? No, H has only a–e.\nTherefore, the true statement is option 3: 11 ∈ F."
+    },
+    {
+        "question_no": 3,
+        "chapter": "Sets 1",
+        "topic": "Finite and Infinite Sets",
+        "question": "Given F = {odd numbers from 3 to 15 exclusive}, what is n(F)?",
+        "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+        ],
+        "correct_answer": 2,
+        "steps": "Exclusive means the endpoints 3 and 15 are not included. The odd numbers strictly between them are 5, 7, 9, 11, 13. There are 5 elements, so n(F) = 5 (option 2)."
+    },
+    {
+        "question_no": 4,
+        "chapter": "Sets 1",
+        "topic": "Finite and Infinite Sets",
+        "question": "Which description best matches the set S = {1, 4, 9, 16, 25, 36, 49}?",
+        "options": [
+            "Perfect squares from 1^2 to 7^2 (inclusive).",
+            "Even numbers less than 15.",
+            "Prime numbers less than 17 (exclusive).",
+            "Odd numbers from 3 to 15 (exclusive)."
+        ],
+        "correct_answer": 1,
+        "steps": "- List the elements of S: {1, 4, 9, 16, 25, 36, 49}.\n- Recognize each as a perfect square: 1=1^2, 4=2^2, 9=3^2, 16=4^2, 25=5^2, 36=6^2, 49=7^2. Hence S = {n^2 | n=1,2,3,4,5,6,7}.\n- Check options:\n  • Even numbers < 15? No: S has odd numbers and numbers > 15.\n  • Prime numbers < 17 (exclusive)? No: 1 and 9 aren’t prime; several elements > 17.\n  • Odd numbers from 3 to 15 (exclusive)? No: S contains even numbers (4,16,36) and 49.\n- Therefore S is the set of perfect squares from 1^2 to 7^2 inclusive.\nAnswer: Option 1."
+    },
+    {
+        "question_no": 5,
+        "chapter": "Sets 1",
+        "topic": "Finite and Infinite Sets",
+        "question": "For Y = {prime numbers less than 13 inclusive}, what is n(Y)?",
+        "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+        ],
+        "correct_answer": 2,
+        "steps": "Primes are numbers greater than 1 with exactly two positive divisors (1 and itself). List primes ≤ 13: 2, 3, 5, 7, 11, 13. Count them: 6 elements. Therefore n(Y) = 6, matching option '6' (the provided “Correct Answer: 2” is incorrect)."
+    }
+]

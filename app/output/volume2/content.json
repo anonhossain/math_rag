@@ -1,0 +1,678 @@
+[
+    {
+        "chapter": "Sets 2",
+        "page": 713,
+        "topics": [
+            {
+                "topic": "Introduction",
+                "page": 713
+            },
+            {
+                "topic": "Number of Elements for Two Sets",
+                "page": 714
+            },
+            {
+                "topic": "Number of Elements for Three Sets",
+                "page": 717
+            },
+            {
+                "topic": "Syllogism",
+                "page": 727
+            },
+            {
+                "topic": "C.X.C. Past Paper Questions",
+                "page": 731
+            }
+        ]
+    },
+    {
+        "chapter": "Algebra 2",
+        "page": 733,
+        "topics": [
+            {
+                "topic": "Addition and Subtraction of Algebraic Terms",
+                "page": 733
+            },
+            {
+                "topic": "Laws of Indices",
+                "page": 734
+            },
+            {
+                "topic": "Changing the Subject of a Formula",
+                "page": 737
+            },
+            {
+                "topic": "Distributive Law",
+                "page": 751
+            },
+            {
+                "topic": "Product of Two Binomial Expressions",
+                "page": 754
+            },
+            {
+                "topic": "Factorizing Using the Distributive Law",
+                "page": 767
+            },
+            {
+                "topic": "Factorizing as the Product of two Binomial Expressions",
+                "page": 768
+            },
+            {
+                "topic": "Factorizing as a Perfect Square",
+                "page": 772
+            },
+            {
+                "topic": "Factorizing as the Difference of two Squares",
+                "page": 774
+            },
+            {
+                "topic": "Factorizing a Quadratic Expression",
+                "page": 775
+            },
+            {
+                "topic": "Algebraic Fractions",
+                "page": 781
+            },
+            {
+                "topic": "Solution of a Quadratic Equation",
+                "page": 784
+            },
+            {
+                "topic": "Solution of Simultaneous Equations—one Linear and one non-linear",
+                "page": 793
+            },
+            {
+                "topic": "Word Problems",
+                "page": 795
+            },
+            {
+                "topic": "C.X.C. Past Paper Questions",
+                "page": 799
+            }
+        ]
+    },
+    {
+        "chapter": "Relations, Functions and Graphs 2",
+        "page": 801,
+        "topics": [
+            {
+                "topic": "Relation and Function",
+                "page": 801
+            },
+            {
+                "topic": "Inverse of a Function",
+                "page": 802
+            },
+            {
+                "topic": "Solution of an Equation Using the Inverse of a Function",
+                "page": 803
+            },
+            {
+                "topic": "Flowchart (or Function Machine)",
+                "page": 804
+            },
+            {
+                "topic": "Graph of a Function and its Inverse",
+                "page": 805
+            },
+            {
+                "topic": "Composite Functions",
+                "page": 807
+            },
+            {
+                "topic": "Inverse of a Composite Function",
+                "page": 810
+            },
+            {
+                "topic": "Interpolating and Extrapolating",
+                "page": 814
+            },
+            {
+                "topic": "Graph of the Function f: x → a nx",
+                "page": 818
+            },
+            {
+                "topic": "Roots of a Quadratic Function",
+                "page": 822
+            },
+            {
+                "topic": "Solution of the Simultaneous Equations —One Linear and One Quadratic",
+                "page": 824
+            },
+            {
+                "topic": "Axis of Symmetry—Maximum or Minimum Value",
+                "page": 830
+            },
+            {
+                "topic": "Gradient of a Curve at a Point",
+                "page": 834
+            },
+            {
+                "topic": "Reciprocal Function",
+                "page": 837
+            },
+            {
+                "topic": "Rate of Change",
+                "page": 841
+            },
+            {
+                "topic": "Distance—Time Graph",
+                "page": 846
+            },
+            {
+                "topic": "Velocity—Time Graph",
+                "page": 854
+            },
+            {
+                "topic": "C.X.C. Past Paper Questions",
+                "page": 865
+            }
+        ]
+    },
+    {
+        "chapter": "Statistics 2",
+        "page": 868,
+        "topics": [
+            {
+                "topic": "Introduction",
+                "page": 868
+            },
+            {
+                "topic": "Estimating the Mean from Grouped Data",
+                "page": 868
+            },
+            {
+                "topic": "using an Assumed Mean",
+                "page": 869
+            },
+            {
+                "topic": "Cumulative Frequency Table",
+                "page": 874
+            },
+            {
+                "topic": "Cumulative Frequency curves",
+                "page": 879
+            },
+            {
+                "topic": "Estimating the Median from Grouped Data",
+                "page": 883
+            },
+            {
+                "topic": "Estimating the Mode from Grouped Data",
+                "page": 885
+            },
+            {
+                "topic": "Interquartile Range and Semi-interquartile Range",
+                "page": 888
+            },
+            {
+                "topic": "Standard Deviation",
+                "page": 892
+            },
+            {
+                "topic": "Analysing Statistical Data",
+                "page": 900
+            },
+            {
+                "topic": "Probability",
+                "page": 904
+            },
+            {
+                "topic": "Mutually Exclusive Events",
+                "page": 905
+            },
+            {
+                "topic": "Independent Events",
+                "page": 908
+            },
+            {
+                "topic": "Dependent Events",
+                "page": 910
+            },
+            {
+                "topic": "C.X.C. Past Paper Questions",
+                "page": 911
+            }
+        ]
+    },
+    {
+        "chapter": "Geometry 2",
+        "page": 915,
+        "topics": [
+            {
+                "topic": "Equation of a Straight Line",
+                "page": 915
+            },
+            {
+                "topic": "Determining an Equation Given m and a Point",
+                "page": 916
+            },
+            {
+                "topic": "Determining an Equation Given Two Points",
+                "page": 917
+            },
+            {
+                "topic": "Determining an Equation Given the Two Intercept Points",
+                "page": 918
+            },
+            {
+                "topic": "Analysis of y = mx + c",
+                "page": 920
+            },
+            {
+                "topic": "Parallel Lines",
+                "page": 922
+            },
+            {
+                "topic": "Perpendicular Lines",
+                "page": 923
+            },
+            {
+                "topic": "Length of a Line Segment and Mid-point of a Line Segment",
+                "page": 924
+            },
+            {
+                "topic": "Equation of the Perpendicular Bisector",
+                "page": 926
+            },
+            {
+                "topic": "C.X.C. Past Paper Questions",
+                "page": 928
+            }
+        ]
+    },
+    {
+        "chapter": "Geometry: Transformations 2",
+        "page": 930,
+        "topics": [
+            {
+                "topic": "Translation",
+                "page": 930
+            },
+            {
+                "topic": "Reflection",
+                "page": 933
+            },
+            {
+                "topic": "Rotation",
+                "page": 944
+            },
+            {
+                "topic": "Enlargement",
+                "page": 953
+            },
+            {
+                "topic": "Glide Reflection",
+                "page": 961
+            },
+            {
+                "topic": "C.X.C. Past Paper Questions",
+                "page": 966
+            }
+        ]
+    },
+    {
+        "chapter": "Geometry: Trigonometry 2",
+        "page": 968,
+        "topics": [
+            {
+                "topic": "Radian Measure of an Angle",
+                "page": 968
+            },
+            {
+                "topic": "Length of an Arc of a Circle",
+                "page": 971
+            },
+            {
+                "topic": "Area of a Sector of a Circle",
+                "page": 974
+            },
+            {
+                "topic": "Area of a Segment of a Circle",
+                "page": 978
+            },
+            {
+                "topic": "C.X.C. Past Paper Questions",
+                "page": 981
+            }
+        ]
+    },
+    {
+        "chapter": "Trigonometry 1",
+        "page": 983,
+        "topics": [
+            {
+                "topic": "Trigonometrical Ratios of an Angle",
+                "page": 983
+            },
+            {
+                "topic": "Trigonometrical Ratios for 30° and 60°",
+                "page": 983
+            },
+            {
+                "topic": "Trigonometrical Ratios for 45°",
+                "page": 984
+            },
+            {
+                "topic": "Complementary Angles",
+                "page": 985
+            },
+            {
+                "topic": "Deducing Trigonometrical Ratios from a Trigonometrical Ratio",
+                "page": 986
+            },
+            {
+                "topic": "Squares of the Trigonometrical Ratios",
+                "page": 987
+            },
+            {
+                "topic": "Circular Functions of Angles Between 0° and 360°",
+                "page": 988
+            },
+            {
+                "topic": "Circular Functions of Angles Between -360° and 0°",
+                "page": 993
+            },
+            {
+                "topic": "Sine Rule",
+                "page": 994
+            },
+            {
+                "topic": "Cosine Rule",
+                "page": 997
+            },
+            {
+                "topic": "Area of a Parallelogram and are of a Triangle",
+                "page": 1000
+            },
+            {
+                "topic": "Trigonometrical Formula for the Area of a Triangle",
+                "page": 1002
+            },
+            {
+                "topic": "Area of a Segment of a Circle",
+                "page": 1004
+            },
+            {
+                "topic": "Area of a Segment of a Circle Given r and θ",
+                "page": 1006
+            },
+            {
+                "topic": "C.X.C. Past Paper Questions",
+                "page": 1009
+            }
+        ]
+    },
+    {
+        "chapter": "Vectors and Matrices 1",
+        "page": 1011,
+        "topics": [
+            {
+                "topic": "Defining a Matrix",
+                "page": 1011
+            },
+            {
+                "topic": "Formalising a Matrix",
+                "page": 1012
+            },
+            {
+                "topic": "Addition and Subtraction of Matrices",
+                "page": 1013
+            },
+            {
+                "topic": "Scalar Multiplication",
+                "page": 1015
+            },
+            {
+                "topic": "Matrix Multiplication",
+                "page": 1016
+            },
+            {
+                "topic": "Equal Matrices",
+                "page": 1020
+            },
+            {
+                "topic": "Defining a Vector Quantity",
+                "page": 1020
+            },
+            {
+                "topic": "Representing a Vector Quantity",
+                "page": 1021
+            },
+            {
+                "topic": "A Vector as a Translation",
+                "page": 1024
+            },
+            {
+                "topic": "Equal Vectors",
+                "page": 1025
+            },
+            {
+                "topic": "Inverse Vectors (or Negative Vectors)",
+                "page": 1025
+            },
+            {
+                "topic": "Multiplying a Vector by a Scalar",
+                "page": 1025
+            },
+            {
+                "topic": "Vector Algebra",
+                "page": 1026
+            },
+            {
+                "topic": "Triangle Law of Vectors",
+                "page": 1028
+            },
+            {
+                "topic": "Parallelogram Law of Vectors",
+                "page": 1032
+            },
+            {
+                "topic": "Position Vector",
+                "page": 1035
+            },
+            {
+                "topic": "Displacement Vector",
+                "page": 1037
+            },
+            {
+                "topic": "Resultant Vector",
+                "page": 1039
+            },
+            {
+                "topic": "Unit Vector",
+                "page": 1041
+            },
+            {
+                "topic": "C.X.C. Past Paper Questions",
+                "page": 1043
+            }
+        ]
+    },
+    {
+        "chapter": "Relations, Functions and Graphs 3",
+        "page": 1047,
+        "topics": [
+            {
+                "topic": "Graph of the Cubic Function f:x→ax³",
+                "page": 1047
+            },
+            {
+                "topic": "Graph of the Squared Reciprocal Function f: x → a x−2",
+                "page": 1050
+            },
+            {
+                "topic": "Graph of a Circular Function",
+                "page": 1053
+            },
+            {
+                "topic": "Graphical Solutions of a Trigonometrical Equation",
+                "page": 1056
+            },
+            {
+                "topic": "Maximum or Minimum Value of a Quadratic Equation",
+                "page": 1058
+            },
+            {
+                "topic": "Solution of a Quadratic Inequation",
+                "page": 1062
+            },
+            {
+                "topic": "Word Problem—Quadratic Inequation",
+                "page": 1067
+            },
+            {
+                "topic": "Linear Programming",
+                "page": 1069
+            },
+            {
+                "topic": "Areas Under a Curve",
+                "page": 1074
+            },
+            {
+                "topic": "Area Under a Velocity-Time Curve",
+                "page": 1077
+            },
+            {
+                "topic": "C.X.C. Past Paper Questions",
+                "page": 1079
+            }
+        ]
+    },
+    {
+        "chapter": "Geometry 3",
+        "page": 1082,
+        "topics": [
+            {
+                "topic": "Angles in a Circle",
+                "page": 1082
+            },
+            {
+                "topic": "Tangent to a Circle",
+                "page": 1087
+            },
+            {
+                "topic": "Tangents to a Circle",
+                "page": 1090
+            },
+            {
+                "topic": "Angle Between a Tangent and a Chord",
+                "page": 1094
+            },
+            {
+                "topic": "Secant",
+                "page": 1097
+            },
+            {
+                "topic": "C.X.C. Past Paper Questions",
+                "page": 1099
+            }
+        ]
+    },
+    {
+        "chapter": "Trigonometry 2",
+        "page": 1100,
+        "topics": [
+            {
+                "topic": "Tan $A = { \\frac { \\sin A } { \\cos A } }$",
+                "page": 1100
+            },
+            {
+                "topic": "Solution of Trigonometrical Equations",
+                "page": 1101
+            },
+            {
+                "topic": "Trigonometrical Identities",
+                "page": 1103
+            },
+            {
+                "topic": "3-D Problems",
+                "page": 1104
+            },
+            {
+                "topic": "Angles of Elevation and Depression",
+                "page": 1109
+            },
+            {
+                "topic": "Relative Velocity",
+                "page": 1117
+            },
+            {
+                "topic": "The Earth—Latitude and Longitude",
+                "page": 1127
+            },
+            {
+                "topic": "C.X.C. Past Paper Questions",
+                "page": 1140
+            }
+        ]
+    },
+    {
+        "chapter": "Vectors and Matrices 2",
+        "page": 1043,
+        "topics": [
+            {
+                "topic": "Determinant of a 2×2Matrix",
+                "page": 1043
+            }
+        ]
+    },
+    {
+        "chapter": "× 2 Adjoint Matrix",
+        "page": 1144,
+        "topics": [
+            {
+                "topic": "Inverse of a Non-Singular 2 × 2 Matrix",
+                "page": 1145
+            },
+            {
+                "topic": "Solution of Simultaneous Equations",
+                "page": 1147
+            },
+            {
+                "topic": "Geometry",
+                "page": 1153
+            },
+            {
+                "topic": "Transformation",
+                "page": 1158
+            },
+            {
+                "topic": "Transformation",
+                "page": 1159
+            },
+            {
+                "topic": "Composite Transformation",
+                "page": 1161
+            },
+            {
+                "topic": "C.X.C. Past Paper Questions",
+                "page": 1169
+            },
+            {
+                "topic": "C.X.C. Model Examinations 1 to",
+                "page": 6
+            },
+            {
+                "topic": "Paper 1 - General Proficiency",
+                "page": 1174
+            },
+            {
+                "topic": "C.X.C. Model Examinations 1 to",
+                "page": 6
+            },
+            {
+                "topic": "Paper 2 - General Proficiency",
+                "page": 1204
+            },
+            {
+                "topic": "Three Figure Tables",
+                "page": 1223
+            },
+            {
+                "topic": "Answers",
+                "page": 1239
+            }
+        ]
+    }
+]

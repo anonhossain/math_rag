@@ -1,0 +1,376 @@
+1 Sets 1 3   
+Defining a Set 3   
+Element—Number of Elements in a Set 4   
+Finite and Infinite Sets 4   
+Null Set (or Empty Set) 5   
+Universal Set 5   
+Subset 5   
+Number of Subsets 6   
+Equal Sets 7   
+Equivalent Sets—One-to-One Correspondence 7   
+Venn Diagrams 7   
+Complement 7   
+Intersection of Two Sets 8   
+Union of Two Sets 8   
+Subset 9   
+Disjoint Sets 9   
+Number of Elements in Two Sets 11   
+2 Number Theory 14   
+Set of Natural Numbers 14   
+Set of Whole Numbers 14   
+Set of Integers 14   
+Set of Rational Numbers 15   
+Set of Irrational Numbers 15   
+Set of Real Numbers 15   
+Basic Arithmetic Operations 16   
+Some Meanings of Zero 16   
+Identity for Addition 17   
+Identity for Multiplication 17   
+Inverse for Numbers Under Addition 17   
+Inverse for Numbers Under Multiplication 17   
+Multiplication by Zero 17   
+Division by Zero 17   
+Law of Closure 17   
+Commutative Law 18   
+Associative Law 18   
+Distributive Law 18   
+Powers of Numbers 18   
+Defined Arithmetic Operations 20   
+Factors of a Number 21   
+Set of Square Numbers 22   
+Set of Rectangular Numbers 22   
+Set of Prime Numbers 23   
+Set of Composite Numbers 23   
+Set of Either Prime or Composite Numbers 23   
+Prime Factors of a Number 23   
+Multiples of a Number 24   
+Set of Even Numbers 25   
+Set of Odd Numbers 25   
+Set of Either Odd or Even Numbers 25   
+Highest Common Factor (H.C.F.) 26   
+Lowest Common Multiple (L.C.M.) 27   
+Sequence of Numbers 28   
+Number Bases 29   
+Decimal System 29   
+Binary System 30   
+Converting from Decimal to Bicimal 32   
+Converting from Bicimal to Decimal 33   
+Adding Binary Numbers 34   
+Subtracting Binary Numbers 34   
+Multiplying Binary Numbers 34   
+Numbers to Base Five 36   
+Converting from Decimal to Base Five 36   
+Converting from Base Five to Decimal 37   
+Adding Base Five Numbers 37   
+Subtracting Base Five Numbers 38   
+Multiplying Base Five Numbers 38   
+Octal Numbers 39   
+Converting from Decimal to Octal 39   
+Converting from Octal to Decimal 40   
+Adding Octal Numbers 40   
+Subtracting Octal Numbers 41   
+Multiplying Octal Numbers 41   
+Other Number Bases 42   
+
+3 Computation 44   
+Order of Arithmetic Operations 44   
+Operations with Whole Numbers 44   
+Word Problems—Whole Numbers 45   
+Operations with Common Fractions 48   
+Word Problems—Fractions 51   
+Operations with Mixed Numbers 53   
+Mixed Operations—Fractions 54   
+Operations with Decimals 57   
+Decimal Numbers 59   
+Word Problems—Decimals 61   
+Mixed Operations—Decimals 63   
+Approximation: Nearest Whole Number 65   
+Approximation: Nearest Power of Ten 65   
+Approximation: Decimal Places 67   
+Recurring Decimals 68   
+Approximation: Significant Figures 69   
+Standard Form (or Scientific Notation) 70   
+Constructing the Range in Which the Exact Value of a Computation must Lie 71   
+Short Cuts in Computation 75   
+Ratio 78   
+Proportional Parts 79   
+Direct Proportion 82   
+Ready Reckoner 83   
+Inverse Proportion 86   
+Percentage of a Quantity 87   
+Expressing One Quantity as a Percentage of Another 88   
+Arithmetic Mean (or Average) 90   
+Square of a Number 92   
+Square Root of a Number 96   
+Reciprocal of a Number 101   
+C.X.C. Past Paper Questions 103   
+
+4 Measurement 105   
+Metric System 105   
+Metric System Unit of Length 106   
+Metric System Unit for Area 107   
+Metric System Unit for Volume 109   
+Metric System Unit of Capacity 110   
+Metric System Unit of Mass 111   
+Système International d' Unités 112   
+Areas and Perimeters of Simple Plane Figures 115   
+Circle 127   
+Area and Perimeter of a Complex Compound Figure 132   
+Volume, Density and Surface Area of a Simple Right Solid 136   
+Volume and Surface Area of a Sphere 151   
+Time 154   
+Average Speed 156   
+Converting Units of Speed 159   
+Estimated Margin of Error for a Given   
+Measurement 160   
+Calculations involving Numbers Derived from a set of Measurements 160   
+Measurement on Maps and Scale Drawings 161   
+C.X.C. Past Paper Questions 165   
+
+5 Consumer Arithmetic 169   
+Salary 169   
+Basic Wage 171   
+Overtime Wage—Gross Wage 172   
+Commission—Gross Wage 174   
+Income Tax 176   
+Percentage Profit and Percentage Loss 180   
+Percentage Change 182   
+Discount 184   
+Sales Tax—VAT 186   
+Hire Purchase 187   
+Mortgage 191   
+Rates—Land and Building Taxes 192   
+Water Rates 194   
+Gas Rates 195   
+Posting a Parcel 196   
+Electricity Bills 198   
+Telephone Bills 203   
+Foreign Exchange 206   
+Simple Interest 210   
+Simple Interest Table 212   
+Compound Interest 216   
+Depreciation 221   
+C.X.C. Past Paper Questions 224   
+
+6 Algebra 1 229   
+Introduction 229   
+Using a Symbol to Represent a Number 229   
+Substituting a Numeral for a Symbol in an 231   
+Algebraic Expression   
+Addition and Subtraction of Algebraic   
+Terms 233   
+Multiplication and Division of Algebraic   
+Terms 235   
+Distributive Law 238   
+Binary Operation 241   
+Factorization 242   
+Factorizing Using the Distributive Law 243   
+Highest Common Factor (H.C.F.) 244   
+Factorizing Using the Highest Common   
+Factor 245   
+Factorizing by Grouping 246   
+Addition and Subtraction of Algebraic   
+Fractions 248   
+Multiplication and Division of Algebraic   
+Fractions 251   
+Equations 252   
+Solution of a Linear Equation with One   
+Unknown 252   
+Inequations 257   
+Solution of a Linear Inequation with One   
+Unknown 258   
+Simultaneous Equations 262   
+Solution of Simultaneous Linear Equations 262   
+Word Problem—Linear Equation 266   
+Word Problem—Linear Inequation 270   
+Word Problem—Simultaneous Linear Equations 272   
+Positive Integral Index 276   
+Multiplication 276   
+Division 276   
+Power to a Power 277   
+Zero Index 277   
+Negative Index 278   
+Fractional (Rational) Index 278   
+Laws of Indices 280   
+Solution of an Equation Where the Unknown Quantity is in the Index 283   
+Standard Form (or Scientific Notation) 284   
+Logarithm 287   
+Antilogarithm 288   
+Logarithm Theory 289   
+Solution of an Equation Using Logarithms 292   
+C.X.C. Past Paper Questions 293   
+
+7 Relations, Functions and Graphs I 295   
+The Cartesian Plane 295   
+Scale 296   
+Drawing a Diagram 297   
+Simple Linear Graphs 299   
+Inequations (or Inequalities) 301   
+Representing an Inequality on a Number Line 304   
+Representing an Inequality on a Graph 305   
+Relation 307   
+Functions 309   
+A Relation but not a Function 310   
+Image of x 311   
+Graph of the Function f: x → ax 313   
+Graph of the Function f: x → ax2 314   
+Direct Variation 315   
+Inverse Variation 318   
+General Form of the Linear Function 320   
+Graph of the Linear Function 320   
+Length of a Straight Line 324   
+Mid-Point of a Straight Line 324   
+Gradient of a Straight Line 324   
+Equation of a Straight Line 327   
+Parallel Lines 330   
+Perpendicular Lines 331   
+Point of Intersection 333   
+Solution of a Simple Equation by the   
+Method of Intersecting Graphs 333   
+Solution of Simultaneous Linear Equations   
+by the Method of Intersecting Graphs 335   
+Graphs of Linear Inequalities 338   
+Solution of Simultaneous Linear   
+Inequations 341   
+General Form of the Quadratic Function 342   
+Graph of the Quadratic Function 343   
+Solutions of a Quadratic Equation by the   
+Method of Intersecting Graphs 346   
+Experimental Data 349   
+C.X.C. Past Paper Questions 353   
+
+8 Statistics 1 356   
+Introduction 356   
+Proportionate Bar Chart (or Composite Bar   
+Chart) 357   
+Bar Chart (or Column Graph) 359   
+Chronological Bar Chart 361   
+Pie Chart 363   
+Line Graph 366   
+Variables 369   
+Frequency Table with Ungrouped Data 370   
+Histogram for Ungrouped Data 372   
+Frequency Polygon for Ungrouped Data 375   
+Frequency Table with Grouped Data 378   
+Width of a Class Interval (or Class Size) 379   
+Histogram for Grouped Data 383   
+Frequency Polygon for Grouped Data 385   
+Measures of Central Tendency 388   
+Mean 388   
+Median 391   
+Mode 394   
+Frequency Curves 398   
+Types of Frequency Curves 398   
+Comparing the Three Measures of Central   
+Tendency 399   
+Choosing a Measure of Central Tendency 400   
+Measures of Dispersion 400   
+Range 401   
+Interquartile Range and Semi-Interquartile   
+Range 402   
+Probability 407   
+Sample Space, Outcomes and Events 407   
+Equally Likely Events 407   
+The Impossible Event 407   
+The Certain Event 407   
+Probability Dealing with One Event and its   
+Complement 407   
+Theoretical Probability 408   
+C.X.C. Past Paper Questions 411   
+
+9 Geometry 1 415   
+Introduction 415   
+Point 415   
+Line Segment 415   
+Line 416   
+Ray 416   
+Angles 416   
+Revolution 417   
+Clockwise or Anti-clockwise 418   
+Degrees 419   
+Types of Angles 421   
+Properties of Angles Formed by Intersecting Lines 422   
+Measuring Angles 432   
+Drawing Angles 433   
+Parallel Lines 433   
+Perpendicular Lines 434   
+Constructing a Line Segment 434   
+Bisecting a Line Segment 435   
+Bisecting an Angle 435   
+Constructing Angles of 90°, 45° and 22.5° 438   
+Constructing Angles of 60°, 30° and 15° 439   
+Bisecting an Angle Continuously 440   
+Plane and Polygon 441   
+Triangle 442   
+Elements of a Triangle 442   
+Types of Triangle 442   
+Angle Properties of a Triangle 443   
+Proof of Theorems 445   
+Constructing a Unique Triangle 448   
+Properties of Congruent Triangles 453   
+Properties of Isosceles and Equilateral Triangles 455   
+Similar Triangles 458   
+Properties of Similar Triangles 459   
+Pythagoras' Theorem 462   
+Quadrilateral 466   
+Elements of a Quadrilateral 466   
+Types of Quadrilateral 467   
+Angle Properties of a Quadrilateral 468   
+Constructing a Unique Quadrilateral 472   
+Polygon 478   
+Types of Polygon 478   
+Angle Properties of a Polygon 479   
+Areas: Triangle, Trapezium, Parallelogram and Rectangle 482   
+Areas: Triangle, Rhombus and Square 483   
+Circle 485   
+Properties of a Circle 485   
+Angle Properties of a Circle 487   
+Solids 498   
+Net: Two Dimensional Representation of a   
+Solid 499   
+Plan and Elevations 502   
+Plan 507   
+C.X.C. Past Paper Questions 509   
+
+10 Geometry: Symmetry and Transformations 1 510   
+Symmetry 510   
+Translational Symmetry 510   
+Line Symmetry (or Reflective Symmetry) 513   
+Rotational Symmetry 516   
+Transformations 519   
+Translation 520   
+Properties of a Translation 520   
+Column Vector 522   
+Image Under a Translation 523   
+Inverse Translation 525   
+Reflection 528   
+Properties of a Reflection 529   
+Image Under a Reflection 530   
+Inverse Reflection 536   
+Rotations 539   
+Properties of Rotation 540   
+Image of a Point Under a Rotation 542   
+Image Under a Rotation about the Origin 543   
+Inverse Rotations 545   
+Finding the Centre of Rotation and the   
+Angle of Rotation 546   
+Enlargement 549   
+Types of Enlargements 550   
+Properties of Enlargements 552   
+Image Under an Enlargement 557   
+Enlargement on the Cartesian Plane 558   
+Inverse Enlargements 560   
+C.X.C. Past Paper Questions 564   
+
+11 Geometry: Trigonometry 567   
+Introduction 567   
+Notation for a Triangle 567   
+Sine of an Angle 568   
+Sin θ 568   
+Sin−1x or Arcsin x 569   
+Calculating an Unknown Side 571   
+Calculating an Unknown Angle 571   
+Cosine of an Angle 575   
+Cos θ 575   
+Cos−1x or Arccos x 576   
+Calculating an Unknown Side 578

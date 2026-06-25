@@ -1,0 +1,72 @@
+[
+    {
+        "question_no": 1,
+        "chapter": "Sets 1",
+        "topic": "Finite and Infinite Sets",
+        "question": "Solve for x: |2x − 5| = 7",
+        "options": [
+            "x = −1 only",
+            "x = 6 only",
+            "x = −1 or x = 6",
+            "No real solutions"
+        ],
+        "correct_answer": 3,
+        "steps": "1) For an absolute value equation |A| = b (with b ≥ 0), we solve A = b or A = −b.\n2) Here, |2x − 5| = 7 ⇒ 2x − 5 = 7 or 2x − 5 = −7.\n3) Solve 2x − 5 = 7: 2x = 12 ⇒ x = 6.\n4) Solve 2x − 5 = −7: 2x = −2 ⇒ x = −1.\n5) Check: |2(6) − 5| = |12 − 5| = |7| = 7; |2(−1) − 5| = |−2 − 5| = |−7| = 7. Both work.\nAnswer: x = −1 or x = 6 (Option 3)."
+    },
+    {
+        "question_no": 2,
+        "chapter": "Sets 1",
+        "topic": "Finite and Infinite Sets",
+        "question": "Solve for x: 3(x - 2) = 2x + 5",
+        "options": [
+            "11",
+            "-11",
+            "1",
+            "0"
+        ],
+        "correct_answer": 1,
+        "steps": "1) Distribute 3 on the left: 3(x − 2) = 3x − 6, so 3x − 6 = 2x + 5.\n2) Subtract 2x from both sides: (3x − 2x) − 6 = 5 → x − 6 = 5.\n3) Add 6 to both sides: x = 11.\nVerification: 3(11 − 2) = 3·9 = 27 and 2·11 + 5 = 27, so it checks.\nCorrect option: 11. (The listed “Correct Answer: 1” appears to be incorrect.)"
+    },
+    {
+        "question_no": 3,
+        "chapter": "Sets 1",
+        "topic": "Finite and Infinite Sets",
+        "question": "If the radius of a circle is increased by 20%, by what percent does its area increase?",
+        "options": [
+            "20%",
+            "40%",
+            "44%",
+            "48%"
+        ],
+        "correct_answer": 3,
+        "steps": "1) Let the original radius be r, so area A = πr².\n2) Increase radius by 20%: new radius r' = 1.2r.\n3) New area A' = π(1.2r)² = πr²(1.2)² = A × 1.44.\n4) Therefore, the area increases by 1.44 − 1 = 0.44 = 44%.\nAnswer: 44% (Option 3)."
+    },
+    {
+        "question_no": 4,
+        "chapter": "Sets 1",
+        "topic": "Finite and Infinite Sets",
+        "question": "What is the determinant of the matrix [[3, 2], [5, 1]]?",
+        "options": [
+            "7",
+            "-7",
+            "-13",
+            "13"
+        ],
+        "correct_answer": 2,
+        "steps": "1) For a 2×2 matrix [[a, b], [c, d]], the determinant is ad − bc.\n2) Here, a = 3, b = 2, c = 5, d = 1.\n3) Compute ad = 3 × 1 = 3.\n4) Compute bc = 2 × 5 = 10.\n5) Determinant = 3 − 10 = −7.\n6) Therefore, the correct option is '-7'. (The provided 'Correct Answer: 2' appears to be incorrect.)"
+    },
+    {
+        "question_no": 5,
+        "chapter": "Sets 1",
+        "topic": "Finite and Infinite Sets",
+        "question": "For what value of k will the system of equations 2x + 3y = 7 and 4x + ky = 14 have infinitely many solutions?",
+        "options": [
+            "4",
+            "6",
+            "7",
+            "3"
+        ],
+        "correct_answer": 2,
+        "steps": "For two linear equations a1x + b1y = c1 and a2x + b2y = c2 to have infinitely many solutions, they must represent the same line, so a1/a2 = b1/b2 = c1/c2.\nHere: (a1, b1, c1) = (2, 3, 7) and (a2, b2, c2) = (4, k, 14).\n- Compute a1/a2 = 2/4 = 1/2.\n- For equality, require b1/b2 = 3/k = 1/2 ⇒ k = 6.\n- Check c1/c2 = 7/14 = 1/2, which is consistent.\nTherefore, k = 6. (Note: this contradicts the listed “Correct Answer: 2”; the correct option is 6.)"
+    }
+]
